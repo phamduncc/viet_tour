@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#F3F4F6"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#111827">
+    <text x="40" y="70" font-size="34" font-weight="700">VietTour Guide</text>
+    <text x="40" y="110" font-size="18" fill="#374151">Bản đồ Việt Nam (offline placeholder)</text>
+  </g>
+  <path d="M560 90
+           C520 120 540 150 510 190
+           C480 230 500 250 470 290
+           C440 330 460 360 430 400
+           C400 440 420 460 380 470
+           C350 480 330 455 340 430
+           C350 400 330 380 350 350
+           C370 320 360 300 380 270
+           C400 240 390 220 410 190
+           C430 160 420 145 450 120
+           C480 95 510 75 560 90Z"
+        fill="#10B981" opacity="0.22" stroke="#059669" stroke-width="4"/>
+  <circle cx="520" cy="165" r="7" fill="#2563EB"/>
+  <circle cx="470" cy="285" r="7" fill="#2563EB"/>
+  <circle cx="420" cy="395" r="7" fill="#2563EB"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1F2937">
+    <text x="535" y="170">Miền Bắc</text>
+    <text x="485" y="290">Miền Trung</text>
+    <text x="435" y="400">Miền Nam</text>
+  </g>
+</svg>
